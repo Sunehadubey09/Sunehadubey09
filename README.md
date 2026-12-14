@@ -20,3 +20,6 @@ Business and product professional building data science and machine learning ski
 ## Tools
 **Python** (pandas, NumPy, scikit-learn, Matplotlib, Seaborn) · **SQL** · **Tableau** · **Power BI** · **Excel** · **Streamlit** · Git/GitHub
 
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/suneha-dubey-6382031a0/)
