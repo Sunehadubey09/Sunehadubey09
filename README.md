@@ -3,7 +3,7 @@
 Business and product professional building data science and machine learning skills. I'm interested in turning data into clear, decision-ready insight, especially where analytics meets product and business strategy.
 
 - 🎓 Executive MBA in Product Leadership · AGMP, IIM Ahmedabad
-- 📊 Advanced Certification in Applied Data Science, Machine Learning & AI (UpskillCampus)
+- 📊 Applied Data Science, Machine Learning and AI, IIT Guwahati
 - 🔍 Open to Senior Business Analyst, Product Owner and Product Manager roles
 
 ## Featured projects
